@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-28-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -22,7 +22,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 - [Coding Agents](#coding-agents) - 16 agents for writing, reviewing and shipping code
 - [General-Purpose Agents](#general-purpose-agents) - 5 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
-- [Build-Your-Own Frameworks](#build-your-own-frameworks) - 2 open-source frameworks to build your own agent
+- [Build-Your-Own Frameworks](#build-your-own-frameworks) - 3 open-source frameworks to build your own agent
 
 ---
 
@@ -77,6 +77,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | --- | --- |
 | [Goose](https://block.github.io/goose/) | Open-source general-purpose agent from Block that runs on your machine as a desktop app, CLI or API |
 | [OpenClaw](https://openclaw.ai) | Open-source self-hosted personal agent that lives on your machine and meets you in WhatsApp, Telegram, Discord, Slack and more |
+| [OpenHarness](https://github.com/autonomous-ai/openharness) | Open-source harness that runs coding agents across your machines from one command centre 
 
 ---
 
