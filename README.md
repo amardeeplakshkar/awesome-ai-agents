@@ -57,6 +57,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [Manus](https://manus.im) | General-purpose agent that plans and executes multi-step tasks and delivers finished files like decks, sites and spreadsheets |
 | [ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/) | ChatGPT's agentic mode that browses, runs code and completes complex tasks on its own virtual computer |
 | [Rakazo](https://rakazo.com) | Open-source team of persistent AI bots you self-host for free |
+| [Orkas](https://orkas.ai/?source=gh_museagents&utm_source=github.com&utm_medium=referral&utm_campaign=github&utm_content=general_purpose) | Open-source, local-first desktop AI workspace that coordinates specialist agents to implement scoped code changes and turn project files into reports, decks or websites |
 
 ---
 
