@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -20,7 +20,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 ## Contents
 
 - [Coding Agents](#coding-agents) - 18 agents for writing, reviewing and shipping code
-- [General-Purpose Agents](#general-purpose-agents) - 6 agents for research, planning and everyday tasks
+- [General-Purpose Agents](#general-purpose-agents) - 8 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
 - [Build-Your-Own Frameworks](#build-your-own-frameworks) - 3 open-source frameworks to build your own agent
 
@@ -60,6 +60,8 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/) | ChatGPT's agentic mode that browses, runs code and completes complex tasks on its own virtual computer |
 | [Rakazo](https://rakazo.com) | Open-source team of persistent AI bots you self-host for free |
 | [Orkas](https://orkas.ai/?source=gh_museagents&utm_source=github.com&utm_medium=referral&utm_campaign=github&utm_content=general_purpose) | Open-source, local-first desktop AI workspace that coordinates specialist agents to implement scoped code changes and turn project files into reports, decks or websites |
+| [Buffy by Freebuff](https://freebuff.com/buffy) | Free unlimited personal assistant that orders, books, replies and follows up across Gmail, Calendar, Slack and Notion, on schedules and by text |
+| [Hermes Agent](https://hermes-agent.nousresearch.com) | Open-source self-hosted agent from Nous Research with persistent memory, scheduling and messaging across Telegram, Discord, Slack, WhatsApp and email - free MIT download, any model provider |
 
 ---
 
