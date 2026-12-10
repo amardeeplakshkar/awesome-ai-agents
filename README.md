@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -19,7 +19,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 
 ## Contents
 
-- [Coding Agents](#coding-agents) - 18 agents for writing, reviewing and shipping code
+- [Coding Agents](#coding-agents) - 19 agents for writing, reviewing and shipping code
 - [General-Purpose Agents](#general-purpose-agents) - 8 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
 - [Build-Your-Own Frameworks](#build-your-own-frameworks) - 3 open-source frameworks to build your own agent
@@ -48,6 +48,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 |[NOVA](https://runnova.ai/)| AI coding agent for your terminal and the web that builds, fixes and ships code from plain-language prompts - free plan with daily credits |
 | [Friday](https://www.tryfridaywork.com) | Free MIT desktop app that runs Claude Code, Codex, Cursor and more coding agents side by side on your own computer |
 |[AutoSE](https://autose.dev/) | Local-first coding agent that plans, implements and validates code changes on models you run yourself |
+| [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) | MiniMax coding agent with an open-source MIT terminal harness and desktop workspace, bring your own model key or use a MiniMax account |
 ---
 
 ## General-Purpose Agents
