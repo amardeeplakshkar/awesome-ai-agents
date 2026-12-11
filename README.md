@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -19,8 +19,8 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 
 ## Contents
 
-- [Coding Agents](#coding-agents) - 19 agents for writing, reviewing and shipping code
-- [General-Purpose Agents](#general-purpose-agents) - 8 agents for research, planning and everyday tasks
+- [Coding Agents](#coding-agents) - 20 agents for writing, reviewing and shipping code
+- [General-Purpose Agents](#general-purpose-agents) - 9 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
 - [Build-Your-Own Frameworks](#build-your-own-frameworks) - 3 open-source frameworks to build your own agent
 
@@ -49,6 +49,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [Friday](https://www.tryfridaywork.com) | Free MIT desktop app that runs Claude Code, Codex, Cursor and more coding agents side by side on your own computer |
 |[AutoSE](https://autose.dev/) | Local-first coding agent that plans, implements and validates code changes on models you run yourself |
 | [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) | MiniMax coding agent with an open-source MIT terminal harness and desktop workspace, bring your own model key or use a MiniMax account |
+| [Lumo Code](https://github.com/ProtonLumo/lumo-code) | Privacy-first open-source terminal coding agent from Proton that reads, edits and runs code with on-device encryption and no training on requests, free with your own API key |
 ---
 
 ## General-Purpose Agents
@@ -63,6 +64,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [Orkas](https://orkas.ai/?source=gh_museagents&utm_source=github.com&utm_medium=referral&utm_campaign=github&utm_content=general_purpose) | Open-source, local-first desktop AI workspace that coordinates specialist agents to implement scoped code changes and turn project files into reports, decks or websites |
 | [Buffy by Freebuff](https://freebuff.com/buffy) | Free unlimited personal assistant that orders, books, replies and follows up across Gmail, Calendar, Slack and Notion, on schedules and by text |
 | [Hermes Agent](https://hermes-agent.nousresearch.com) | Open-source self-hosted agent from Nous Research with persistent memory, scheduling and messaging across Telegram, Discord, Slack, WhatsApp and email - free MIT download, any model provider |
+| [Claude Duet](https://claude.com/product/claude-duet) | Anthropic proactive work agent on Claude Opus 5.5 with its own cloud computer that briefs you each morning, works while you are away and drafts docs, spreadsheets and prototypes |
 
 ---
 
