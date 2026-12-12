@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -19,7 +19,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 
 ## Contents
 
-- [Coding Agents](#coding-agents) - 20 agents for writing, reviewing and shipping code
+- [Coding Agents](#coding-agents) - 22 agents for writing, reviewing and shipping code
 - [General-Purpose Agents](#general-purpose-agents) - 9 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
 - [Build-Your-Own Frameworks](#build-your-own-frameworks) - 3 open-source frameworks to build your own agent
@@ -50,6 +50,8 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 |[AutoSE](https://autose.dev/) | Local-first coding agent that plans, implements and validates code changes on models you run yourself |
 | [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) | MiniMax coding agent with an open-source MIT terminal harness and desktop workspace, bring your own model key or use a MiniMax account |
 | [Lumo Code](https://github.com/ProtonLumo/lumo-code) | Privacy-first open-source terminal coding agent from Proton that reads, edits and runs code with on-device encryption and no training on requests, free with your own API key |
+| [Crush](https://github.com/charmbracelet/crush) | Terminal coding agent from Charm that works with almost any model, with a shared interactive terminal, LSP context and MCP support - free to install, bring your own model |
+| [CCode](https://ccode.si) | Terminal coding agent with a free plan of $10 of hosted model credits a month across 7 open models, no card, GitHub sign-in |
 ---
 
 ## General-Purpose Agents
