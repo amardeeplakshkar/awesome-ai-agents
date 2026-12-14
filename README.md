@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-41-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -19,7 +19,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 
 ## Contents
 
-- [Coding Agents](#coding-agents) - 22 agents for writing, reviewing and shipping code
+- [Coding Agents](#coding-agents) - 24 agents for writing, reviewing and shipping code
 - [General-Purpose Agents](#general-purpose-agents) - 10 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
 - [Build-Your-Own Frameworks](#build-your-own-frameworks) - 3 open-source frameworks to build your own agent
@@ -52,6 +52,8 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [Lumo Code](https://github.com/ProtonLumo/lumo-code) | Privacy-first open-source terminal coding agent from Proton that reads, edits and runs code with on-device encryption and no training on requests, free with your own API key |
 | [Crush](https://github.com/charmbracelet/crush) | Terminal coding agent from Charm that works with almost any model, with a shared interactive terminal, LSP context and MCP support - free to install, bring your own model |
 | [CCode](https://ccode.si) | Terminal coding agent with a free plan of $10 of hosted model credits a month across 7 open models, no card, GitHub sign-in |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | Open-source terminal, desktop and editor coding agent from Alibaba that works with Qwen, other provider APIs or local models |
+| [Kimi Code](https://www.kimi.ai/code) | Moonshot AI coding agent for terminal, desktop and VS Code that reads code, edits files, runs commands and tests changes |
 ---
 
 ## General-Purpose Agents
