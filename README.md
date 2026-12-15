@@ -5,7 +5,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-41-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-43-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -19,10 +19,10 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 
 ## Contents
 
-- [Coding Agents](#coding-agents) - 24 agents for writing, reviewing and shipping code
+- [Coding Agents](#coding-agents) - 25 agents for writing, reviewing and shipping code
 - [General-Purpose Agents](#general-purpose-agents) - 10 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
-- [Build-Your-Own Frameworks](#build-your-own-frameworks) - 3 open-source frameworks to build your own agent
+- [Build-Your-Own Frameworks](#build-your-own-frameworks) - 4 open-source frameworks to build your own agent
 
 ---
 
@@ -54,6 +54,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [CCode](https://ccode.si) | Terminal coding agent with a free plan of $10 of hosted model credits a month across 7 open models, no card, GitHub sign-in |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | Open-source terminal, desktop and editor coding agent from Alibaba that works with Qwen, other provider APIs or local models |
 | [Kimi Code](https://www.kimi.ai/code) | Moonshot AI coding agent for terminal, desktop and VS Code that reads code, edits files, runs commands and tests changes |
+| [Factory Droids](https://factory.ai/product/droids) | Coding agents that plan, write, test and ship code from a natural-language task across terminal, IDE, browser and Slack |
 ---
 
 ## General-Purpose Agents
@@ -90,7 +91,8 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | --- | --- |
 | [Goose](https://block.github.io/goose/) | Open-source general-purpose agent from Block that runs on your machine as a desktop app, CLI or API |
 | [OpenClaw](https://openclaw.ai) | Open-source self-hosted personal agent that lives on your machine and meets you in WhatsApp, Telegram, Discord, Slack and more |
-| [OpenHarness](https://github.com/autonomous-ai/openharness) | Open-source harness that runs coding agents across your machines from one command centre 
+| [OpenHarness](https://github.com/autonomous-ai/openharness) | Open-source harness that runs coding agents across your machines from one command centre
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Open-source MIT agent harness from DeepSeek AI with an everything-is-a-plugin architecture, in developer preview and runnable locally from npm or source | 
 
 ---
 
