@@ -1,11 +1,11 @@
 # 🤖 Awesome AI Agents - AI Coding Agents
 
-> A curated list of 43 AI coding agents that plan, build, test and ship code for you - Muse Code, Claude Code, Codex, Cursor and more, plus general-purpose and automation agents that code.
+> A curated list of 45 AI coding agents that plan, build, test and ship code for you - Muse Code, Claude Code, Codex, Cursor and more, plus general-purpose and automation agents that code.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-43-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-45-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -13,13 +13,13 @@
 
 ## Why This List
 
-This list focuses on AI coding agents, not a generic list of all AI agents. This one groups the 43 agents that actually do the work - coding agents, general-purpose agents, automation agents and frameworks to build your own - so you can find the right one in seconds, without hunting across different sites.
+This list focuses on AI coding agents, not a generic list of all AI agents. This one groups the 45 agents that actually do the work - coding agents, general-purpose agents, automation agents and frameworks to build your own - so you can find the right one in seconds, without hunting across different sites.
 
 ---
 
 ## Contents
 
-- [Coding Agents](#coding-agents) - 25 agents for writing, reviewing and shipping code
+- [Coding Agents](#coding-agents) - 27 agents for writing, reviewing and shipping code
 - [General-Purpose Agents](#general-purpose-agents) - 10 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
 - [Build-Your-Own Frameworks](#build-your-own-frameworks) - 4 open-source frameworks to build your own agent
@@ -56,6 +56,8 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | Open-source terminal, desktop and editor coding agent from Alibaba that works with Qwen, other provider APIs or local models |
 | [Kimi Code](https://www.kimi.ai/code) | Moonshot AI coding agent for terminal, desktop and VS Code that reads code, edits files, runs commands and tests changes |
 | [Factory Droids](https://factory.ai/product/droids) | Coding agents that plan, write, test and ship code from a natural-language task across terminal, IDE, browser and Slack |
+| [Sakana Code](https://sakana.ai/code/) | Open-source Apache-2.0 coding agent from Sakana AI for macOS and Linux, built around the Fugu Max orchestration model, with a free desktop app and CLI and pay-as-you-go model usage |
+| [Genie Code CLI](https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai) | Databricks local terminal coding agent for data and AI work that edits local files, queries Databricks data and deploys workspace resources, with no separate model subscription and a free monthly Genie quota | |
 ---
 
 ## General-Purpose Agents
