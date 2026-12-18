@@ -13,7 +13,7 @@
 
 ## Why This List
 
-This list focuses on AI coding agents, not a generic list of all AI agents. This one groups the 45 agents that actually do the work - coding agents, general-purpose agents, automation agents and frameworks to build your own - so you can find the right one in seconds, without hunting across different sites.
+This list focuses on AI coding agents, not a generic list of all AI agents. This one groups the 47 agents that actually do the work - coding agents, general-purpose agents, automation agents and frameworks to build your own - so you can find the right one in seconds, without hunting across different sites.
 
 ---
 
