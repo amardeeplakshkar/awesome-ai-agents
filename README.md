@@ -1,6 +1,6 @@
 # 🤖 Awesome AI Agents - AI Coding Agents
 
-> A curated list of 47 AI coding agents that plan, build, test and ship code for you - Muse Code, Claude Code, Codex, Cursor and more, plus general-purpose and automation agents that code.
+> A curated list of 47 AI coding agents that plan, build, test and ship code for you - Muse Code, Claude Code, Codex, Grok Build and more, plus general-purpose and automation agents that code.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -34,7 +34,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [Muse Code](https://dev.meta.ai/docs/muse-code) | Meta's terminal and CI coding agent built on Muse Spark that plans, edits and runs commands with approvals and a sandbox |
 | [Claude Code](https://claude.com/product/claude-code) | Anthropic's terminal coding agent that reads a codebase, plans changes, edits files, runs tests and opens PRs |
 | [OpenAI Codex](https://openai.com/codex/) | OpenAI's coding agent in ChatGPT, editor and terminal that works on tasks in parallel in cloud sandboxes |
-| [Cursor](https://cursor.com) | AI-first code editor with agents across desktop, CLI, web and mobile that plan, write and review code |
+| [Grok Build](https://cursor.com) | AI-first code editor (formerly Cursor) with agents across desktop, CLI, web and mobile that plan, write and review code |
 | [Gemini CLI](https://geminicli.com) | Google's open-source terminal agent that brings Gemini into the terminal for coding, shell and file tasks |
 | [GitHub Copilot](https://github.com/features/copilot) | GitHub's AI coding assistant and agent for chat, code review, CLI and cloud coding tasks |
 | [OpenCode](https://opencode.ai) | Open-source coding agent for terminal, desktop and IDE that works with 200+ model providers |
