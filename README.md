@@ -87,6 +87,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [Google Jules](https://jules.google.com) | Google's asynchronous coding agent that clones a repo into a cloud VM and returns changes as PRs |
 | [Polylane](https://polylane.com) | AI SRE agent that finds production issues and opens fix PRs |
 | [Lodol](https://www.lodol.com:443/pricing) | Workflow automation you describe in chat, with AI agent steps across many apps, free plan with 100 runs a month and no payment details |
+| [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) | Managed AI agents for businesses, IT teams, and MSPs handling voice receptionists, inbox triage, weekly reporting, daily site watch, and read-only AI DBA health checks with human sign-off |
 
 ---
 
