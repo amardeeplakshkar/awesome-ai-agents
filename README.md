@@ -108,16 +108,16 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 
 ## Related Lists
 
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - best free LLM APIs
-- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code
-- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control coding agents from your phone
-- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - best Cursor coding plugins
-- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent AI agents
-- [Awesome AI Agent Chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agents inside messaging apps
-- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworkers
-- [Awesome Agent Search Tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - search tools for AI agents
-- [Awesome Agent Secrets Management](https://github.com/amardeeplakshkar/awesome-agent-secrets-management) - secrets management for AI agents
-- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - generative UI tools for AI agents
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 60 free LLM API providers
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 80 agent skills for Claude Code
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 64 tools to control coding agents from your phone
+- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 39 Cursor coding plugins
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - 37 long-running AI agents
+- [Awesome AI Agent Chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - 38 AI agent chatbots
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - 48 local AI coworker tools
+- [Awesome Agent Search Tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - 34 search tools for AI agents
+- [Awesome Agent Secrets Management](https://github.com/amardeeplakshkar/awesome-agent-secrets-management) - 41 secrets management tools for agents
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - 27 generative UI tools for agents
 
 ## Contributing
 
