@@ -1,11 +1,11 @@
 # 🤖 Awesome AI Agents - AI Coding Agents
 
-> A curated list of 52 AI coding agents that plan, build, test and ship code for you - Muse Code, Claude Code, Codex, Grok Build and more, plus general-purpose and automation agents that code.
+> A curated list of 53 AI coding agents that plan, build, test and ship code for you - Muse Code, Claude Code, Codex, Grok Build and more, plus general-purpose and automation agents that code.
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/Entries-52-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-53-blue.svg)](#contents)
 
 **Keywords:** `ai agents` · `autonomous ai agents` · `ai coding agents` · `coding agents` · `general purpose ai agents` · `ai automation` · `agent frameworks`
 
@@ -13,13 +13,13 @@
 
 ## Why This List
 
-This list focuses on AI coding agents, not a generic list of all AI agents. This one groups the 52 agents that actually do the work - coding agents, general-purpose agents, automation agents and frameworks to build your own - so you can find the right one in seconds, without hunting across different sites.
+This list focuses on AI coding agents, not a generic list of all AI agents. This one groups the 53 agents that actually do the work - coding agents, general-purpose agents, automation agents and frameworks to build your own - so you can find the right one in seconds, without hunting across different sites.
 
 ---
 
 ## Contents
 
-- [Coding Agents](#coding-agents) - 31 agents for writing, reviewing and shipping code
+- [Coding Agents](#coding-agents) - 32 agents for writing, reviewing and shipping code
 - [General-Purpose Agents](#general-purpose-agents) - 12 agents for research, planning and everyday tasks
 - [Automation Agents](#automation-agents) - 4 agents that work on their own and hand back finished work
 - [Build-Your-Own Frameworks](#build-your-own-frameworks) - 5 open-source frameworks to build your own agent
@@ -62,6 +62,7 @@ This list focuses on AI coding agents, not a generic list of all AI agents. This
 | [AtomCode](https://github.com/atomgit-atomcode/atomcode) | Open-source terminal coding agent in Rust that works with any OpenAI-compatible API, with free tokens via the AtomGit CodingPlan on official builds |
 | [Kettu](https://github.com/KettuAI/Kettu) | Free open-source AGPL desktop workbench that runs 50 coding agents side by side in one window with split panes, worktrees and phone and web access, no account needed locally |
 | [Ling-Harness](https://github.com/inclusionAI/Ling-Harness) | Free open-source MIT terminal coding agent from Ant Group built on pi for hours-long jobs, with deterministic recovery, compaction and verification, run as lingcode |
+| [UzooCode](https://github.com/uzoo-ai/uzoocode) | Free open-source MIT terminal coding agent in Python that works with any OpenAI-compatible endpoint, with a live TUI, session resume and MCP support. |
 ---
 
 ## General-Purpose Agents
